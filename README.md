@@ -1,5 +1,12 @@
-## Hi there 👋
+## 👋 Hi there, I'm Yuchen Wang
 
+I'm interested in Large Language Models (LLMs), AI Agents, and writing clear technical notes on what I learn.
+
+### 🚀 About Me
+
+- 📝 Keeping structured notes on **LLMs**, **AI Agents**, and **Agentic Workflows**
+- 🌱 Currently learning **LangChain**, **LangGraph**, **RAG**, and **AI application development**
+- ⚡ Always trying to turn complex AI concepts into simple notes and working code
 <!--
 **Flamevo/Flamevo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
