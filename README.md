@@ -1,4 +1,4 @@
-![snake-id](./snake-id.svg)
+![pacman-id](./snake-id.svg?v=2)
 ## 👋 Hi there, I'm Yuchen Wang
 
 I'm interested in Large Language Models (LLMs), AI Agents, and writing clear technical notes on what I learn.
